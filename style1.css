@@ -1,0 +1,416 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Playfair Display", serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+.navbar {
+    position: fixed;
+    background-color: #f8f9fa;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px ;
+    
+}
+
+/* Logo */
+.logo img {
+    position: relative;
+    top: -5px;
+    height: 80px;
+    width: 150px;
+}
+
+/* Menu Links */
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.menu li {
+    position: relative;
+    top: 5px;
+    font-size: 18px;
+}
+
+.menu li a {
+    text-decoration: none;
+    color: black;
+    padding: 10px 15px;
+    display: block;
+  
+}
+
+.menu li a:hover {
+    color: #f8cc2d;
+    border-bottom: 1px solid black;
+}
+
+/* Dropdown Menu */
+.dropdown-menu {
+    list-style: none;
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color:  #f8f9fa;
+    min-width: 150px;
+    
+}
+
+.dropdown-menu li a {
+    color: black;
+    padding: 10px;
+    display: block;
+    text-decoration: none;
+    background-color:  #f8f9fa;
+}
+
+.dropdown-menu li a:hover {
+    background-color:  #f8f9fa;
+    color: #f8cc2d;
+}
+
+/* Show dropdown when hovering */
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+/* Sign In / Sign Up Buttons */
+.auth-buttons {
+    list-style: none;
+    display: flex;
+    color: #000;
+    position: relative;
+    top: 5px;
+    font-size: 25px;
+  
+}
+.auth-buttons:hover {
+    color: #f39c12;
+}
+
+.btn {
+    color: white;
+    text-decoration: none;
+    
+  
+}
+
+.btn:hover {
+    color: #e68a00;
+}
+
+
+
+/* Banner Section */
+.update-banner {
+    background-color: #000;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.banner-buttons {
+    margin-top: 8px;
+}
+
+.btn, .btn-outline {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 5px;
+    margin: 3px;
+    cursor: pointer;
+}
+
+.btn {
+    background-color: #f39c12;
+    color: white;
+}
+
+.btn-outline {
+    background-color: transparent;
+    border: 1px solid white;
+    color: white;
+}
+
+
+
+/* Product Section */
+.product-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    background: white;
+    margin: 30px;
+    width: 90%;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    padding: 20px;
+}
+
+.product-image img {
+    position: relative;
+    width: 460px;
+    border-radius: 8px;
+    transition: 0.3s;
+    right: 200px;
+}
+
+.product-image img:hover {
+    transform: scale(1.05);
+}
+
+.product-details {
+    margin-left: 30px;
+    max-width: 400px;
+}
+
+.price span {
+    color: green;
+    font-weight: bold;
+}
+
+.sizes button {
+    background: #f1f1f1;
+    border: 1px solid #ccc;
+    margin: 3px;
+    padding: 5px 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.sizes button:hover {
+    background: black;
+    color: white;
+}
+
+.quantity button {
+    background: black;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+}
+
+.quantity input {
+    width: 30px;
+    text-align: center;
+}
+
+.cart-btn {
+    background-color: #f39c12;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.cart-btn:hover {
+    background-color: black;
+}
+
+/* Info Section */
+.info-section {
+    position: relative;
+    width: 80%;
+    margin: 20px;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.sale-image {
+    background-image: url(assest/images/Black\ and\ White\ Fashion\ For\ Men\ Twitter\ Post.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 600px;
+    width: 100%;
+    position: relative;
+    top: 25px;
+}
+/* start men-banner */
+.banner-post {
+    position: relative;
+    height: 650px;
+    width: 100%;
+    border: 1px solid black;
+    top: 25px;
+}
+.banner-post img {
+    position: absolute;
+    height: 650px;
+    width: 100%;
+}
+.banner-post span {
+    position: absolute;
+    font-size: 35px;
+    color: #000000;
+    height: 75px;
+    width: 300px;
+    background-color: #ffffff;
+    text-align: center;
+    top: 500px;
+    left: 1000px;
+    border-radius: 50px;
+    align-content: center;
+}
+.banner-post span:hover{
+    background-color: rgb(78, 255, 2);
+    color: #f8f9fa;
+}
+
+/* start here sarre post  */
+.saare-banner img {
+    position: relative;
+    height: 459px;
+    width: 100%;
+}
+
+/* start women-container  */
+.container-women {
+    position: relative;
+    height: 900px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    top: 30px;
+}
+.women-box {
+    position: relative;
+    height: 900px;
+    width: 45%;
+}
+.women-box img {
+    height: 850px;
+    width: 100%;
+}
+
+.women-heading  {
+    position: absolute;
+    height: 50px;
+    width: 150px;
+    color: rgb(241, 241, 241);
+    background-color: transparent;
+    text-align: center;
+    text-decoration: none;
+    left: 270PX;
+    text-transform: uppercase;
+    align-content: center;
+    top: 390px;
+    border:1px solid #ffffff;
+    border-radius:10px;
+    font-size: 19px;
+    font-weight: bold;
+}
+.women-heading:hover {
+    background-color: #000000;
+    color: rgb(244, 226, 226);
+
+}
+.container-pieces {
+    position: relative;
+    height: 600px;
+    width: 100%;
+    top: 30px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.women-frame {
+    position: relative;
+    height: 580px;
+    width: 25%;
+    top: 20px;
+}
+.women-frame img {
+    height: 550px;
+    width: 100%;
+}
+.women-frame h3 {
+    position: absolute;
+    font-size: 20px;
+    background-color: transparent;
+    color: #000000;
+    border-radius: 10px;
+    border: 1px solid rgb(3, 3, 3);
+    height: 40px;
+    width: 120px;
+    text-align: center;
+    left: 130px;
+    align-content: center;
+    top: 465px;
+}
+.women-frame h3:hover{
+    background-color: #000000;
+    color: #ffffff;
+}
+/* srart now men banner */
+.men-banner img{
+    position: relative;
+    height: 450px;
+    width: 100%;
+}
+
+
+/* here is footer start */
+.footer {
+    background: #111;
+    color: #ddd;
+    padding: 40px;
+    margin-top: 50px;
+}
+.footer-container {
+    position: relative;
+    height: 200px;
+    width: 100%;
+    top: 30px;
+    display: flex;
+    justify-content: space-around;
+}
+.footer h3 {
+    margin-bottom: 15px;
+    font-size: 18px;
+    color: #fff;
+}
+.footer p,
+.footer a {
+    font-size: 14px;
+    color: #bbb;
+    text-decoration: none;
+    font-size: 20px;
+    
+}
+.footer a:hover {
+    color: #fff;
+}
+
+.social-icons {
+    position: relative;
+    font-size: 18px;
+    border-bottom: none;
+    top: 3px;
+
+}
+.mail  {
+    position: relative;
+    background-color: black;
+    border-bottom: none;
+    color: white;
+}
+.footer-bottom {
+    position: relative;
+    text-align: center;
+    border-top: 1px solid #333;
+    top: 20px;
+    padding-top: 15px;
+    font-size: 13px;
+    color: #999;
+}

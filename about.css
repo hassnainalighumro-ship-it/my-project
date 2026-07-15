@@ -1,0 +1,224 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Playfair Display", serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+.navbar {
+    position: fixed;
+    background-color: #f8f9fa;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px ;
+    
+}
+
+/* Logo */
+.logo img {
+    position: relative;
+    top: -5px;
+    height: 80px;
+    width: 150px;
+}
+
+/* Menu Links */
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.menu li {
+    position: relative;
+    top: 5px;
+    font-size: 18px;
+}
+
+.menu li a {
+    text-decoration: none;
+    color: black;
+    padding: 10px 15px;
+    display: block;
+  
+}
+
+.menu li a:hover {
+    color: #f8cc2d;
+    border-bottom: 1px solid black;
+}
+
+/* Dropdown Menu */
+.dropdown-menu {
+    list-style: none;
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color:  #f8f9fa;
+    min-width: 150px;
+    
+}
+
+.dropdown-menu li a {
+    color: black;
+    padding: 10px;
+    display: block;
+    text-decoration: none;
+    background-color:  #f8f9fa;
+}
+
+.dropdown-menu li a:hover {
+    background-color:  #f8f9fa;
+    color: #f8cc2d;
+}
+
+/* Show dropdown when hovering */
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+/* Sign In / Sign Up Buttons */
+.auth-buttons {
+    list-style: none;
+    display: flex;
+    color: #000;
+    position: relative;
+    top: 5px;
+    font-size: 25px;
+  
+}
+.auth-buttons:hover {
+    color: #f39c12;
+}
+
+.btn {
+    color: white;
+    text-decoration: none;
+    
+  
+}
+
+.btn:hover {
+    color: #e68a00;
+}
+/* here is start now about page */
+
+.container-about-page img{
+    position: relative;
+    height: 550px;
+    width: 100%;
+    border: 0.5px solid black;
+}
+.about {
+    text-align: center;
+    padding: 40px 20px;
+    max-width: 900px;
+    margin: auto;
+}
+.about h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.mission {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    background: #fff;
+    padding: 40px 20px;
+}
+.mission-box {
+    flex: 1 1 300px;
+    background: #f3f3f3;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.team {
+    text-align: center;
+    padding: 50px 20px;
+    background: #fff;
+}
+.team-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+.team-member {
+    width: 250px;
+    background: #f7f7f7;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.team-member img {
+    width: 100px;
+    border-radius: 50%;
+}
+.team-member h3 {
+    margin-top: 10px;
+    color: #222;
+}
+.team-member h4 {
+    color: #ffb400;
+    margin-bottom: 10px;
+}
+/* here is footer start now */
+.footer {
+    background: #111;
+    color: #ddd;
+    padding: 40px;
+    margin-top: 0px;
+}
+.footer-container {
+    position: relative;
+    height: 200px;
+    width: 100%;
+    top: 30px;
+    display: flex;
+    justify-content: space-around;
+}
+.footer h3 {
+    margin-bottom: 15px;
+    font-size: 18px;
+    color: #fff;
+}
+.footer p,
+.footer a {
+    font-size: 14px;
+    color: #bbb;
+    text-decoration: none;
+    font-size: 20px;
+    
+}
+.footer a:hover {
+    color: #fff;
+}
+
+.social-icons {
+    font-size: 18px;
+    border-bottom: none;
+    margin-top: 30px;
+
+}
+.mail  {
+    position: relative;
+    background-color: black;
+    border-bottom: none;
+    color: white;
+}
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #333;
+    margin-top: 20px;
+    padding-top: 15px;
+    font-size: 13px;
+    color: #999;
+}

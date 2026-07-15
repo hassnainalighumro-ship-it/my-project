@@ -1,0 +1,805 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Playfair Display", serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+
+.navbar {
+    color: #000000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px;
+    position: relative;
+    border-bottom: 1px solid #222;
+    z-index: 10;
+}
+
+.left-menu a {
+    color: #000000;
+    text-decoration: none;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.left-menu img {
+    width: 18px;
+    height: 12px;
+    border-radius: 2px;
+}
+/* .logo {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    letter-spacing: 2px;
+} */
+.right-menu {
+    display: flex;
+    gap: 20px;
+}
+
+.right-menu a {
+    color: #000000;
+    text-decoration: none;
+    font-size: 14px;
+}
+.right-menu a:hover {
+    color: #c5c5c5;
+}
+
+
+.navbar {
+    position: fixed;
+    background-color: #f8f9fa;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px ;
+    
+}
+
+/* Logo */
+.logo img {
+    position: relative;
+    top: -5px;
+    height: 80px;
+    width: 150px;
+}
+
+/* Menu Links */
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.menu li {
+    position: relative;
+    top: 5px;
+    font-size: 18px;
+}
+
+.menu li a {
+    text-decoration: none;
+    color: black;
+    padding: 10px 15px;
+    display: block;
+  
+}
+
+.menu li a:hover {
+    color: #f8cc2d;
+    border-bottom: 1px solid black;
+}
+
+/* Dropdown Menu */
+.dropdown-menu {
+    list-style: none;
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color:  #f8f9fa;
+    min-width: 150px;
+    
+}
+
+.dropdown-menu li a {
+    color: black;
+    padding: 10px;
+    display: block;
+    text-decoration: none;
+    background-color:  #f8f9fa;
+}
+
+.dropdown-menu li a:hover {
+    background-color:  #f8f9fa;
+    color: #f8cc2d;
+}
+
+/* Show dropdown when hovering */
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+/* Sign In / Sign Up Buttons */
+.auth-buttons {
+    list-style: none;
+    display: flex;
+    color: #000;
+    position: relative;
+    top: 5px;
+    font-size: 25px;
+  
+}
+.auth-buttons:hover {
+    color: #f39c12;
+}
+
+.btn {
+    color: white;
+    text-decoration: none;
+    
+  
+}
+
+.btn:hover {
+    color: #e68a00;
+}
+
+/* service section start now */
+.services {
+    text-align: center;
+    padding: 60px;
+}
+
+.services h2 {
+    font-size: 48px;
+    margin-bottom: 40px;
+    color: #333;
+}
+
+
+.service-box {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+
+.service {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    width: 220px;
+    padding: 20px;
+    transition: 0.3s;
+}
+
+.service:hover {
+    transform: translateY(-8px);
+}
+
+.service img {
+    width: 110px;
+    height: 80px;
+    margin-bottom: 15px;
+}
+
+.service h3 {
+    position: relative;
+    font-size: 18px;
+    color: #111;
+    margin-bottom: 10px;
+    top: 10px;
+
+}
+
+.service p {
+    
+    top: 10px;
+    font-size: 14px;
+    color: #555;
+}
+
+.service span {
+    color: green;
+    font-weight: bold;
+}
+/* here is end service */
+
+/* here is start login page now */
+.login-container {
+    position: relative;
+    background: white;
+    padding: 30px 40px;
+    margin: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    height: 450px;
+    width: 420px;
+    left: 550px;
+    top:0;
+    text-align: center;
+}
+
+.login-container h2 {
+    margin-top: 40px;
+    color: #333;
+}
+
+.input-box {
+    margin-bottom: 15px;
+}
+
+.input-box input {
+    position: relative;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    top: 20px;
+}
+
+.btn-login {
+    position: relative;
+    width: 100%;
+    background: #000000;
+    color: rgb(255, 240, 240);
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 16px;
+    top: 35px;
+}
+
+.btn-login:hover {
+    background: #e87502;
+}
+
+.signup-text {
+    margin-top: 65px;
+    font-size: 14px;
+}
+
+.signup-text a {
+    color: #333;
+    text-decoration: none;
+    font-weight: bold;
+}
+/* here is end now */
+
+.heading1 {
+    position: relative;
+    font-size: 52px;
+    top: 30px;
+    text-align: center;
+}
+
+.container-cards {
+    position: relative;
+    height: 550px;
+    width: 100%;
+    top: 15px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffffff;
+}
+
+.cards {
+    position: relative;
+    height: 450px;
+    width: 21%;
+    border: 0px solid gray;
+    border-radius: 10px;
+}
+
+.cards img {
+    position: absolute;
+    height: 450px;
+    width: 100%;
+    border-radius: 10px;
+}
+.cards img:hover {
+    transform: scaleX(1);
+    
+    
+}
+.overlay-cloth {
+    position: absolute;
+    background: rgb(255, 253, 253);
+    width: 100%;
+    transition: .5s ease;
+    opacity:0;
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    padding: 20px;
+    text-align: center;
+    top: 320px;
+}
+.cards .overlay-cloth:hover {
+    opacity: 1;
+}
+
+.heading3 {
+    position: relative;
+    font-size: 52px;
+    top: 50px;
+    text-align: center;
+}
+
+.container-video {
+    position: relative;
+    height: 560px;
+    width: 100%;
+    border: 2px solid black;
+    top: 50px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.heading2 {
+    position: relative;
+    font-size: 50px;
+    text-align: center;
+    top: 80px;
+    
+}
+.container-brands {
+    position: relative;
+    height: 450px;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    top: 60px;
+}
+
+.brands-box {
+    position: relative;
+    height: 290px;
+    width: 20%;
+    border: 2px solid blanchedalmond;
+
+}
+.brands-box img {
+    position: absolute;
+    height: 290px;
+    width: 100%;
+}
+
+/* .brands-box a{
+    position: relative;
+    text-decoration: none;
+    font-size: 20px;
+    color: #000000;
+    top: 255px;
+    left: 105px;
+    text-align: center;
+} */
+
+
+.promo img {
+    position: relative;
+    height: 550px;
+    width: 100%;
+    top: 20px;
+}
+
+.heading-brands {
+    position: relative;
+    font-size: 50px;
+    text-align: center;
+    top: 20px;
+    
+}
+.container-web {
+    position: relative;
+    height: 550px;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    top: 30px;
+}
+
+.boxes {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    height: 510px;
+    width: 22%;
+
+    
+}
+.boxes:hover {
+    transform: translatey(5px);
+    box-shadow: 3px 3px 3px 3px grey;
+}
+.boxes img {
+    transition: opacity 0.5s ease;
+    position: absolute;
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+}
+.boxes img.hover-img {
+    opacity: 0;
+}
+.boxes:hover img.hover-img {
+    opacity: 1;
+}
+.boxes:hover img.default-img {
+    opacity: 0;
+}
+.p-product p{
+    position: relative;
+    font-size: 18px;
+    top: 430px;
+    text-align: center;
+}
+.price-product  h3 {
+    position: relative;
+    font-size: 18px;
+    text-align: center;
+    top: 415px;
+    font-weight: bold;
+}
+.anker a {
+    position: relative;
+    top: 410px;
+    text-decoration: none;
+    height: 35px;
+    width: 185px;
+    border-radius: 15px;
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+    align-content: center;
+    left: 105px;
+    color: #000;
+
+}
+/* brands start now */
+
+.heading0-brands {
+    position: relative;
+    font-size: 50px;
+    text-align: center;
+    top: 50px;
+    
+}
+.promo1 img {
+    position: relative;
+    height: 300px;
+    width: 100%;
+    top: 70px;
+
+}
+.container-web1 {
+    position: relative;
+    height: 620px;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    top: 120px;
+}
+
+.boxes1 {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    height: 510px;
+    width: 22%;
+
+    
+}
+.boxes1:hover {
+    transform: translatey(5px);
+    box-shadow: 3px 3px 3px 3px grey;
+}
+.boxes1 img {
+    transition: opacity 0.5s ease;
+    position: absolute;
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+}
+.boxes1 img.hover-img {
+    opacity: 0;
+}
+.boxes1:hover img.hover-img {
+    opacity: 1;
+}
+.boxes1:hover img.default-img {
+    opacity: 0;
+}
+.p-product1 p{
+    position: relative;
+    font-size: 18px;
+    top: 430px;
+    text-align: center;
+}
+.price-product1  h3 {
+    position: relative;
+    font-size: 18px;
+    text-align: center;
+    top: 415px;
+    font-weight: bold;
+}
+
+.anker1 a {
+    position: relative;
+    top: 410px;
+    text-decoration: none;
+    height: 35px;
+    width: 185px;
+    border-radius: 15px;
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+    align-content: center;
+    left: 100px;
+    color: #000;
+
+}
+
+.heading1-brands {
+    position: relative;
+    font-size: 50px;
+    text-align: center;
+    top: 50px;
+    
+}
+.promo2 img {
+    position: relative;
+    height: 300px;
+    width: 100%;
+    top: 70px;
+
+}
+.container-web2 {
+    position: relative;
+    height: 620px;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    top: 120px;
+}
+
+.boxes2 {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    height: 510px;
+    width: 22%;
+
+    
+}
+.boxes2:hover {
+    transform: translatey(5px);
+    box-shadow: 3px 3px 3px 3px grey;
+}
+.boxes2 img {
+    transition: opacity 0.5s ease;
+    position: absolute;
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+}
+.boxes2 img.hover-img {
+    opacity: 0;
+}
+.boxes2:hover img.hover-img {
+    opacity: 1;
+}
+.boxes2:hover img.default-img {
+    opacity: 0;
+}
+.p-product2 p{
+    position: relative;
+    font-size: 18px;
+    top: 430px;
+    text-align: center;
+}
+.price-product2  h3 {
+    position: relative;
+    font-size: 18px;
+    text-align: center;
+    top: 415px;
+    font-weight: bold;
+}
+
+.anker2 a {
+    position: relative;
+    top: 410px;
+    text-decoration: none;
+    height: 35px;
+    width: 185px;
+    border-radius: 15px;
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+    align-content: center;
+    left: 100px;
+    color: #000;
+
+}
+
+/* here is start compare products */
+.compare-product-heading {
+    text-align: center;
+    font-size: 48px;
+}
+.compare-container {
+    position: relative;
+    height: 850px;
+    width: 100%;
+    border: 2px solid black;
+    top: 25px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.compare-products {
+    position: relative;
+    height: 830px;
+    width: 24%;
+    border: 1px solid blue;
+}
+.compare-products img {
+    height: 500px;
+    width: 100%;
+}
+.compare-products p {
+    text-align: center;
+}
+.compare-products h1 {
+    font-size: 15px;
+    text-align: center;
+}
+.compare-products h2 {
+    text-align: center;
+    font-size: 18px;
+}
+.compare-products h3 {
+    text-align: center;
+    font-size: 18px;
+}
+.compare-products h4 {
+    text-align: center;
+    font-size: 18px;
+}
+.compare-products h5 {
+    text-align: center;
+    font-size: 18px;
+}
+.compare-products h6 {
+    text-align: center;
+    font-size: 18px;
+}
+.add-to-cart a {
+    position: relative;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    left: 115px;
+    top: 15px;
+    font-size: 23px;
+    
+    border: 1px solid black;
+    background-color: black;
+}
+/* her is end now */
+
+/* here is start feedback customers */
+.feedback-heading {
+    text-align: center;
+    padding: 60px ;
+}
+
+.feedback-heading h2 {
+    font-size: 48px;
+    color: #333;
+    margin-bottom: 40px;
+}
+
+
+.feedback-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.feedback-box {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    width: 250px;
+    padding: 20px;
+    
+}
+
+.feedback-box:hover {
+    transform: translateY(-8px);
+}
+
+
+.feedback-box img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+/* Name */
+.feedback-box h3 {
+    color: #111;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+
+.feedback-box p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.5;
+}
+
+
+/* here is footer start */
+.footer {
+    background: #111;
+    color: #ddd;
+    padding: 40px;
+    margin-top: 0px;
+}
+.footer-container {
+    position: relative;
+    height: 200px;
+    width: 100%;
+    top: 30px;
+    display: flex;
+    justify-content: space-around;
+}
+.footer h3 {
+    margin-bottom: 15px;
+    font-size: 18px;
+    color: #fff;
+}
+.footer p,
+.footer a {
+    font-size: 14px;
+    color: #bbb;
+    text-decoration: none;
+    font-size: 20px;
+    
+}
+.footer a:hover {
+    color: #fff;
+}
+
+.social-icons {
+    font-size: 18px;
+    border-bottom: none;
+    margin-top: 30px;
+
+}
+.mail  {
+    position: relative;
+    background-color: black;
+    border-bottom: none;
+    color: white;
+}
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #333;
+    margin-top: 20px;
+    padding-top: 15px;
+    font-size: 13px;
+    color: #999;
+}
